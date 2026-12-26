@@ -28,6 +28,7 @@ classifiers = [
 
 [project.urls]
 Homepage = "https://arabybot.com/guides/arabic-search-django"
+Documentation = "https://arabybot.com/docs/django-arabic-search/"
 Source = "https://github.com/arabybot/django-arabic-search"
 Issues = "https://github.com/arabybot/django-arabic-search/issues"
 

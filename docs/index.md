@@ -1,3 +1,9 @@
+---
+myst:
+  html_meta:
+    description: django-arabic-search gives Django a lookup that finds Arabic names in every spelling, on PostgreSQL and SQLite. Tutorial, guides and reference.
+---
+
 # django-arabic-search
 
 Arabic names have several correct spellings on a keyboard. One employee types `أحمد`, the next one `احمد`, and a customer pastes

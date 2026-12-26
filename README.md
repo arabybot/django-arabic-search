@@ -9,7 +9,9 @@ Customer.objects.filter(name__arabic__contains="احمد")   # finds أحمد ع
 ```
 
 This package adds that `arabic` lookup. It works on PostgreSQL and SQLite, in the admin's search box, in unique constraints, and with
-an index. Arabic guide: <https://arabybot.com/guides/arabic-search-django>
+an index.
+
+Documentation: <https://arabybot.com/docs/django-arabic-search/>. Arabic guide: <https://arabybot.com/guides/arabic-search-django>
 
 ## Install
 
