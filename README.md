@@ -16,7 +16,7 @@ an index. Arabic guide: <https://arabybot.com/guides/arabic-search-django>
 Django 5.2 to 6.1, Python 3.10 or newer.
 
 ```
-pip install https://github.com/arabybot/django-arabic-search/releases/download/1.0.0/django_arabic_search-1.0.0-py3-none-any.whl
+pip install django-arabic-search
 ```
 
 ```python

@@ -21,6 +21,6 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
           NOTES: |
-            First release: the `arabic` lookup for querysets and the Django admin, and the `Arabic` expression for indexes and unique constraints. PostgreSQL and SQLite.
+            The `arabic` lookup for querysets and the Django admin, and the `Arabic` expression for indexes and unique constraints. PostgreSQL and SQLite. What changed in each version: CHANGELOG.md.
 
             How it works, with measured times: https://arabybot.com/guides/arabic-search-django
