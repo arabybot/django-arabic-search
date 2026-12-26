@@ -2,7 +2,6 @@
 
 import os
 import re
-import tomllib
 import unicodedata
 from pathlib import Path
 
@@ -20,7 +19,7 @@ project = "django-arabic-search"
 author = "ArabyBot"
 copyright = "ArabyBot, MIT licence"
 pyproject = (Path(__file__).parent.parent / "pyproject.toml").read_text(encoding="utf-8")
-release = tomllib.loads(pyproject)["project"]["version"]
+release = re.search(r'^version = "(.+)"$', pyproject, re.MULTILINE)[1]
 
 extensions = ["myst_parser", "sphinx.ext.autodoc", "sphinx.ext.intersphinx"]
 myst_heading_anchors = 3
