@@ -36,7 +36,7 @@ where = ["src"]
 
 [tool.ruff]
 line-length = 120
-extend-exclude = ["*.md"]
+extend-exclude = ["*.md", "docs/examples"] # the examples are what makemigrations writes
 
 [tool.ruff.lint]
 select = ["B", "C4", "DJ", "E", "F", "I", "N", "PL", "RUF", "SIM", "UP", "W"]
