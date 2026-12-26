@@ -19,7 +19,8 @@ from arabic_search import sql, text  # noqa: E402
 project = "django-arabic-search"
 author = "ArabyBot"
 copyright = "ArabyBot, MIT licence"
-release = tomllib.loads((Path(__file__).parent.parent / "pyproject.toml").read_text(encoding="utf-8"))["project"]["version"]
+pyproject = (Path(__file__).parent.parent / "pyproject.toml").read_text(encoding="utf-8")
+release = tomllib.loads(pyproject)["project"]["version"]
 
 extensions = ["myst_parser", "sphinx.ext.autodoc", "sphinx.ext.intersphinx"]
 myst_heading_anchors = 3
