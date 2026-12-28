@@ -43,8 +43,16 @@ html_theme_options = {
     "source_repository": "https://github.com/arabybot/django-arabic-search/",
     "source_branch": "main",
     "source_directory": "docs/",
-    "light_css_variables": {"color-brand-primary": "#5b2bcb", "color-brand-content": "#5b2bcb", "color-brand-visited": "#7a5cc0"},
-    "dark_css_variables": {"color-brand-primary": "#c3abff", "color-brand-content": "#c3abff", "color-brand-visited": "#a99bd0"},
+    "light_css_variables": {
+        "color-brand-primary": "#5b2bcb",
+        "color-brand-content": "#5b2bcb",
+        "color-brand-visited": "#7a5cc0",
+    },
+    "dark_css_variables": {
+        "color-brand-primary": "#c3abff",
+        "color-brand-content": "#c3abff",
+        "color-brand-visited": "#a99bd0",
+    },
     "footer_icons": [{"name": "ArabyBot", "url": "https://arabybot.com/?lang=en", "html": "arabybot.com", "class": ""}],
 }
 
