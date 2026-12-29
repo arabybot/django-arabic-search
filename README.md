@@ -127,6 +127,35 @@ Article.objects.annotate(words=SearchVector("body", config="arabic")).filter(wor
 
 Do not put `Arabic("body")` inside the `SearchVector`: it turns `ة` into `ه`, and the stemmer then misses the word.
 
+## In Wagtail
+
+Wagtail's own search misses the same words. `normalize` helps there too: give each page a method with its text in one spelling, list
+the method in `search_fields`, and pass what the visitor typed through the same function. This
+needs no entry in `INSTALLED_APPS`.
+
+```python
+from arabic_search import normalize
+from wagtail.fields import RichTextField
+from wagtail.models import Page
+from wagtail.rich_text import get_text_for_indexing
+from wagtail.search import index
+
+class ArticlePage(Page):
+    body = RichTextField(blank=True)
+
+    def arabic_text(self):
+        return normalize(f"{self.title} {get_text_for_indexing(self.body)}")
+
+    search_fields = Page.search_fields + [index.SearchField("arabic_text"), index.AutocompleteField("arabic_text")]
+```
+
+```python
+ArticlePage.objects.live().search(normalize(query))
+```
+
+The whole recipe, which also makes `المدرسة` and `مدرسة` meet and reads a `StreamField`, is in the guide
+<https://arabybot.com/guides/arabic-search-wagtail?lang=en>. It is tested on Wagtail 7.4 and 8.1 with SQLite, PostgreSQL and MariaDB.
+
 ## Not here
 
 - **MySQL and MariaDB**: the lookup says so with `NotSupportedError`. For MariaDB there is
